@@ -76,9 +76,7 @@ Refer to the eva.sh, make sure that the pretrain_dir should be set correctly.
 ## 📝 TODO
 
 - [x] Open-source the core code for MAC and VEIN.
-- [x] Release the demo training scripts.
-- [ ] Release the data preprocess code.
-- [ ] Release the full training pipeline
+- [x] Release the training scripts.
 - [ ] Refactor the codebase to facilitate easier training and better reproducibility.
 - [ ] Release the pipeline for Qwen serises.
 ---
